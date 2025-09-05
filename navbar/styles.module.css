@@ -1,0 +1,15 @@
+/* menuItem.module.css */
+.item {
+    background: transparent;
+  }
+  .item:hover {
+    background: #f0f0f0 !important;
+  }
+  .item[data-active="true"] {
+    background: #f0f0f0 !important;
+    font-weight: bold;
+  }
+  .item[data-active="true"]:hover {
+    background: #f0f0f0 !important;
+  }
+
